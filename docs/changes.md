@@ -4,7 +4,7 @@ What changed on this site, and when. Numbers move only when the measurement behi
 
 ## 2026
 
-**November 30** — The new-product page gives a result for the first time: initial pipeline orders shipped 98% complete, across all eight retailers. It covers initial orders only, and filling them was the whole company's work.
+**November 30** — The new-product page gives a result for the first time: 96% initial-order accuracy across all eight retailers, comparing initial orders with the plan agreed with each one. For a few hours it gave a different measure instead, the share of those orders shipped, at 98%.
 
 **November 16** — The work history now describes the on-time in-full result the way my resume does: by allocating short supply to fill high-priority orders complete. No figures changed.
 

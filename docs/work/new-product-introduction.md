@@ -1,6 +1,6 @@
 # Forecasting new products before they sell
 
-**I forecast 380+ new-item launches at eight retailers in the US, Canada and the UK, projecting each item's first 12 months of demand from attribute-matched analog items, with initial pipeline orders shipping 98% complete across all eight.** I built the launch plan with each retailer through collaborative planning (CPFR). I also wrote the launch-window rules that stop the review system cutting a launch too early.
+**I forecast 380+ new-item launches at eight retailers in the US, Canada and the UK, projecting each item's first 12 months of demand from attribute-matched analog items, with 96% initial-order accuracy against the plan agreed with each retailer.** I built the launch plan with each retailer through collaborative planning (CPFR). I also wrote the launch-window rules that stop the review system cutting a launch too early.
 
 [The problem](#the-problem) · [How a launch is forecast](#how-a-launch-is-forecast) · [Launch-window rules](#launch-window-rules) · [Limitations](#limitations)
 
@@ -37,7 +37,7 @@ Backtested on 500 new-item cases over a 24-month lookback, false cuts fell from 
 
 ## Limitations
 
-- The 98% covers initial pipeline orders only; replenishment is not in it. Filling those orders was the whole company's work. My part was the forecast and the launch plan.
+- The 96% compares initial orders with the plan agreed with each retailer. Replenishment and sell-through are not in it.
 - The forecast is only as good as the comparable items a planner picks. The system does not choose them.
 - The color-to-season link is weak on existing items, which is why color only sets a new item's starting curve and is replaced by real sales as they arrive.
 - The EU false-cut rate of 12.5% is monitored, not solved, and 33 UK cases is too small a sample to conclude from.

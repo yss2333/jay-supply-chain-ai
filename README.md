@@ -73,7 +73,7 @@ Cutting and raising follow deliberately different rules, because the two ways to
 - [What the weekly job became](docs/work/exception-based-planning.md) — rules settle what they can, a person takes the rest
 - [Allocation when supply is short](docs/work/allocation.md) — on-time-in-full 84% → 98% on the retailer's own scorecard
 - [Handing the system to teams that are not mine](docs/work/handover-to-other-teams.md) — four product divisions, 15+ people, weekly, without me
-- [Forecasting new products before they sell](docs/work/new-product-introduction.md) — 380+ new-item launches at eight retailers in the US, Canada and the UK, initial pipeline orders shipping 98% complete
+- [Forecasting new products before they sell](docs/work/new-product-introduction.md) — 380+ new-item launches at eight retailers in the US, Canada and the UK, 96% initial-order accuracy
 - [Rebuilding the review rules](docs/work/fc-review-overhaul.md) · [Fix the data before you judge the item](docs/work/data-integrity-review.md)
 - [Measuring forecast accuracy at all](docs/work/forecast-accuracy-measurement.md) · [From R to Python to a forecast engine](docs/work/forecast-automation-engine.md)
 
