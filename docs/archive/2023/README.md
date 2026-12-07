@@ -64,5 +64,5 @@ Choosing the test to fit the data, not the other way round, and deciding what co
 
 ## Certificates
 
-- [Google Data Analytics Professional Certificate](certificates/google-data-analytics-professional-certificate.pdf) ([the eight course certificates](certificates/google-data-analytics-courses/))
+- [Google Data Analytics Professional Certificate](certificates/google-data-analytics-professional-certificate.pdf) ([the eight course certificates](https://github.com/yss2333/jay-supply-chain-ai/tree/main/docs/archive/2023/certificates/google-data-analytics-courses))
 - [Tableau Desktop Specialist](certificates/tableau-desktop-specialist.pdf)
