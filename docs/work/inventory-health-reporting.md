@@ -28,7 +28,7 @@ Excess and obsolete (E&O) reporting for five plants in the US, Canada and Europe
 
 ## Result
 
-- **489 SKU-locations of aged excess stock on the first three-year aged list.** An item counts once for each plant that holds it. The part of excess stock older than three years became a named list management could review for liquidation, instead of a share hidden inside total inventory. What was then written off, and when, was their decision.
+- **489 SKU-locations of aged excess inventory on the first three-year aged list.** An item counts once for each plant that holds it. The part of excess stock older than three years became a named list management could review for liquidation, instead of a share hidden inside total inventory. What was then written off, and when, was their decision.
 - **By our estimate, from about 6 hours to 30 minutes per report.** Before, receipt history and forward demand were pulled by hand and tiered in a spreadsheet.
 - **Used by six teams in four departments,** including finance, inventory management and purchasing.
 

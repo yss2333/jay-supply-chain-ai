@@ -4,7 +4,7 @@ What changed on this site, and when. Numbers move only when the measurement behi
 
 ## 2026
 
-**December 16** — The new-product page now gives its result as 100% of initial pipeline fills delivered on time. This replaces the initial-order accuracy figure the page had given since November 30.
+**December 16** — The new-product page now gives its result as 100% of initial pipeline fills delivered on time. This replaces the initial-order accuracy figure the page had given since November 30. The 2023 research role now reads Undergraduate Researcher. The inventory wording now says aged excess inventory and calls the three-year rule a threshold. No figure changed.
 
 **December 15** — The review figures now describe the old cadence the way it was. Every account in all three regions was already reviewed before the system, every two weeks in the US and monthly in Canada and Europe. The earlier wording, one region to three and monthly to weekly, read as if two regions had gone unreviewed. The figure now shows the days between reviews, 14–30 down to 7. The estimate of about 3,100 hours a year came out with it, because it priced a weekly review that did not exist before. The review time, about 5 hours to 2 per account, is unchanged.
 

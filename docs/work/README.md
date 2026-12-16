@@ -34,7 +34,7 @@ Accounts are named where the work being described is my own planning, and left a
 
 | | What it is | Result |
 |---|---|---|
-| | [Excess and aging inventory, five plants](inventory-health-reporting.md) | A 3-year aging standard that did not exist before: 489 SKU-locations of aged excess stock surfaced for management review; excess and obsolete (E&O) reporting for six teams in four departments, by our estimate from about 6 hours to 30 minutes |
+| | [Excess and aging inventory, five plants](inventory-health-reporting.md) | A 3-year aging standard that did not exist before: 489 SKU-locations of aged excess inventory surfaced for management review; excess and obsolete (E&O) reporting for six teams in four departments, by our estimate from about 6 hours to 30 minutes |
 | | [Stock availability checks, automated](stock-check-automation.md) | 5+ requests a week from 15+ accounts, answered from shippable stock net of open orders and deliveries; a scheduled ERP extract that used to be a manual morning routine |
 
 ## Procurement and logistics

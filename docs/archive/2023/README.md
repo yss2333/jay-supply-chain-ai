@@ -27,7 +27,7 @@ The projects from Penn State and 2023 that still shape how I work, most relevant
 
 ![Title slide: Dissecting Factors Influencing Salary, Gender Wage Disparity, and Job Satisfaction](img/research-title-slide.png)
 
-**Dissecting Factors Influencing Salary, Gender Wage Disparity, and Job Satisfaction: A Study of the Data Analyst Job Market and the General U.S. Labor Market.** **Undergraduate Research Assistant, Eberly College of Science, The Pennsylvania State University, May–August 2023.** I proposed the topic and ran the study, funded through the college's Summer Undergraduate Research program and supported by Dr. Prabhani Kuruppumullage Don of the Department of Statistics. I presented the findings as first author at the Undergraduate Research Poster Exhibition.
+**Dissecting Factors Influencing Salary, Gender Wage Disparity, and Job Satisfaction: A Study of the Data Analyst Job Market and the General U.S. Labor Market.** **Undergraduate Researcher, Eberly College of Science, The Pennsylvania State University, May–August 2023.** I proposed the topic and ran the study, funded through the college's Summer Undergraduate Research program and supported by Dr. Prabhani Kuruppumullage Don of the Department of Statistics. I presented the findings as first author at the Undergraduate Research Poster Exhibition.
 
 ### The question
 
