@@ -11,7 +11,7 @@ Accounts are named where the work being described is my own planning, and left a
 | | What it is | Result |
 |---|---|---|
 | ★ | [The forecasting system](forecasting-system.md) | Weighted forecast error 35–45% → 18–25%, live forecasts against the prior method; review 5h → 2h per account; three regions on a weekly cadence; planning-related backorders down 36% since it went live; store in-stock averaging 95.9% from July to October |
-| ★ | [What the weekly job became](exception-based-planning.md) | Every item still reviewed — by rules; a planner takes what the rules could not settle. Monthly cadence → weekly |
+| ★ | [What the weekly job became](exception-based-planning.md) | Every item still reviewed — by rules; a planner takes what the rules could not settle. Biweekly or monthly cadence → weekly |
 | ★ | [Handing the system to teams that are not mine](handover-to-other-teams.md) | Four product divisions: 15+ people in their purchasing and supply chain teams, weekly, configured by them, not run by me |
 | | [Forecasting new products before they sell](new-product-introduction.md) | 380+ new-item launches at eight retailers in the US, Canada and the UK, forecast from attribute-matched analog items, with 96% initial-order accuracy; launch-window rules that stop early cuts |
 | | [Rebuilding the review rules](fc-review-overhaul.md) | A certainty gate on cuts, a floor at the selling rate and tiered ceilings; six accounts re-validated |

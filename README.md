@@ -23,7 +23,7 @@ Also: [how I decide a number is real](docs/how-i-work.md) · [about](docs/about.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/proof-dark.svg">
-  <img alt="Six measured results: weighted forecast error 35-45% to 18-25%, weekly review 5h to 2h per account, regions reviewed weekly 1 to 3, recurring software cost down $26,517 a year, run weekly by four product divisions with 15+ users, on-time in-full 84% to 98% on a retailer's scorecard." src="docs/images/proof.svg" width="100%">
+  <img alt="Six measured results: weighted forecast error 35-45% to 18-25%, forecast review 5h to 2h per account, days between reviews 14-30 to 7, recurring software cost down $26,517 a year, run weekly by four product divisions with 15+ users, on-time in-full 84% to 98% on a retailer's scorecard." src="docs/images/proof.svg" width="100%">
 </picture>
 
 <details>
@@ -32,8 +32,8 @@ Also: [how I decide a number is real](docs/how-i-work.md) · [about](docs/about.
 | Result | Value | Definition, window and caveat |
 |---|---|---|
 | Weighted forecast error | 35–45% → 18–25% | WMAPE, volume-weighted by shipment units · Σ\|actual − forecast\| ÷ Σ\|actual\| · eight major domestic accounts · continuing items; new items are planned through S&OP · the system's live forecasts, each scored three months after it was made (first-quarter forecasts on second-quarter shipments, second-quarter on third), against the prior method, a six-month rolling average of shipments, re-run on the same months · the gap held against retailer orders as well as shipments · the range is the spread across retailers, not uncertainty |
-| Weekly forecast review | 5 h → 2 h per account | ≈60% less time per account review · ≈3,100 hrs/yr of capacity across the team (≈1.5 FTE): 3 hours a week × 20 accounts × 52 weeks · an estimate of what a weekly review of every account would have cost, since Canada and Europe were reviewed monthly or skipped before |
-| Coverage | 1 region → 3, weekly | the US, Canada and Europe · review throughput ≈4× (monthly → weekly), filling a capacity gap without a new hire |
+| Forecast review | 5 h → 2 h per account | ≈60% less time per account review · about 5 hours by hand, about 2 with the system |
+| Review cadence | every 14–30 days → every 7 | the US, Canada and Europe · every account now reviewed weekly, up from every two weeks in the US and monthly in Canada and Europe, filling a capacity gap without a new hire |
 | Recurring software cost | −$26,517 / yr | 88% lower: a third-party planning platform's $30,117/yr license, now retired, less $3,600/yr for the in-house system · a realized saving |
 | Planning backorders | −36% | share of sales orders backordered for planning or procurement reasons, the second and third quarters of 2026 against the same quarters of 2025 · the system went live in January 2026, and with a three-to-four-month lead time the first quarter still ran on orders placed before it · procurement codes sit in the same measure, so I do not claim all of the drop |
 | Store in-stock | 95.9% average, July–October 2026 | share of stores with the item on the shelf, from retailers' weekly point-of-sale feeds · seven major accounts, each averaged equally · for four consecutive months, against a 90% low over the same months of 2025 · retailers run store replenishment, so not all of it is ours · shipments stayed at about 1.08× point-of-sale in both years, so it was not bought with extra stock |

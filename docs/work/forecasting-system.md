@@ -1,12 +1,12 @@
 # The forecasting system
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../images/work/forecasting-system-dark.svg"><img alt="The forecasting system at a glance: weighted forecast error 35-45% down to 18-25%; weekly review 5 hours down to 2 per account; regions reviewed weekly 1 up to 3; run weekly by four product divisions." src="../images/work/forecasting-system.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../images/work/forecasting-system-dark.svg"><img alt="The forecasting system at a glance: weighted forecast error 35-45% down to 18-25%; forecast review 5 hours down to 2 per account; days between reviews 14-30 down to 7; run weekly by four product divisions." src="../images/work/forecasting-system.svg" width="100%"></picture>
 
 **Two parts of this have their own pages: [what the weekly job became](exception-based-planning.md) (how the work is organised now) and [handing it to teams that are not mine](handover-to-other-teams.md).**
 
 [My role](#my-role) · [The problem](#the-problem) · [How it is built](#how-it-is-built) · [Design decisions](#design-decisions) · [One item's trace](#one-items-trace) · [Results](#results) · [Limitations](#limitations)
 
-**On our eight major domestic accounts, the system's live forecasts cut weighted forecast error to 18–25%, against 35–45% for the prior method re-run on the same months. The weekly review went from about 5 hours to 2 per account, and coverage from one region to three, filling a capacity gap without a new hire.** Since the system went live in January 2026, the share of sales orders backordered for planning reasons is down 36%. Store in-stock averaged 95.9% from July to October 2026, against a 90% low over the same months of 2025. An agentic AI planning system for 20+ retail accounts across the US, Canada and Europe, about 1,400 nail SKUs. It placed third of 24 teams in the company-wide AI Awards 2026.
+**On our eight major domestic accounts, the system's live forecasts cut weighted forecast error to 18–25%, against 35–45% for the prior method re-run on the same months. A forecast review went from about 5 hours to 2 per account, and every account in all three regions is now reviewed weekly, up from every two weeks or monthly, filling a capacity gap without a new hire.** Since the system went live in January 2026, the share of sales orders backordered for planning reasons is down 36%. Store in-stock averaged 95.9% from July to October 2026, against a 90% low over the same months of 2025. An agentic AI planning system for 20+ retail accounts across the US, Canada and Europe, about 1,400 nail SKUs. It placed third of 24 teams in the company-wide AI Awards 2026.
 
 ## My role
 
@@ -16,7 +16,7 @@ I co-built the system with one colleague. My part was the agent architecture, th
 
 Before the system, forecasts came from a paid statistical platform, spreadsheets and judgment. Point-of-sale, shipments and forecasts lived in different places, and the same item could get a different call depending on who reviewed it.
 
-A weekly review took about 5 hours per account, more than the team could give 20-plus accounts every week. So only the US got a weekly look; Canada and Europe were reviewed monthly or not at all. When a forecast was wrong, it showed up later as one of two costs: an empty shelf on a popular new item, or cash sitting in stock of a shade that had stopped selling.
+A review took about 5 hours per account, more than the team could give 20-plus accounts. Our process called for a review every two weeks, but in Canada and Europe, depending on priority and business size, accounts were only reviewed monthly. When a forecast was wrong, it showed up later as one of two costs: an empty shelf on a popular new item, or cash sitting in stock of a shade that had stopped selling.
 
 ## How it is built
 
@@ -90,8 +90,8 @@ Most of what the system produces is a non-event like this one, which is the poin
 | Result | Before → after | Kind |
 |---|---|---|
 | **Weighted forecast error** | **35–45% → 18–25%** | measured |
-| **Weekly review** | **5 h → 2 h** per account | measured |
-| **Coverage** | **1 region → 3**, weekly | measured |
+| **Forecast review** | **5 h → 2 h** per account | measured |
+| **Review cadence** | **every 14–30 days → every 7**, three regions | measured |
 | **Software cost** | **−$26,517/yr** net, 88% lower | realized |
 | **Planning-related backorder rate** | **−36%**, Q2–Q3 YoY | measured, not all attributable |
 | **Store in-stock** | **95.9%** average, July–October 2026 | measured, not all attributable |
@@ -101,8 +101,8 @@ Most of what the system produces is a non-event like this one, which is the poin
 <summary><b>How each number was measured</b></summary>
 
 - **Weighted forecast error** — WMAPE, volume-weighted by shipment units · Σ\|actual − forecast\| ÷ Σ\|actual\| · measured on our eight major domestic accounts, by retailer · continuing items; new items are planned through S&OP · the system's live forecasts, planner calls on flagged items included, each scored three months after it was made: first-quarter forecasts against second-quarter shipments, second-quarter forecasts against the third · the prior method, a six-month rolling average of shipments, re-run on the same months with only the data available at the time · the gap held when scored against retailer orders as well as shipments · the range is the spread across retailers
-- **Weekly review** — ≈60% less time per account review · ≈3,100 hrs/yr of capacity across the team (≈1.5 FTE): 3 hours a week × 20 accounts × 52 weeks · an estimate of what a weekly review of every account would have cost, since Canada and Europe were reviewed monthly or skipped before
-- **Coverage** — the US, Canada and Europe · review throughput ≈4× (monthly → weekly)
+- **Forecast review** — ≈60% less time per account review · about 5 hours by hand, about 2 with the system
+- **Review cadence** — the US, Canada and Europe · every account now reviewed weekly, up from every two weeks in the US and monthly in Canada and Europe
 - **Software cost** — a third-party planning platform's $30,117/yr license, now retired, less $3,600/yr for the in-house system, 88% lower · a realized saving
 - **Planning backorders** — backordered order value tagged with planning or procurement reason codes, as a share of all sales-order value · the second and third quarters of 2026 against the same quarters of 2025 · the system went live in January 2026, and with a three-to-four-month lead time the first quarter still ran on orders placed before it · procurement codes sit in the same measure, so I do not claim all of the drop
 - **Store in-stock** — share of stores with the item on the shelf, from each retailer's weekly point-of-sale feed · seven major accounts, nail items, each account's weekly figure averaged equally · a 95.9% average from July to October 2026; over the same months of 2025 it dipped to 90% · 95.9% is this year's average and 90% last year's low, so this is not an average-to-average gain · retailers run their own store replenishment, so I do not claim all of it · shipments ran at about 1.08 times point-of-sale in both years, so it was not bought with extra stock

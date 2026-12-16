@@ -6,11 +6,11 @@
 
 ## The problem
 
-A weekly forecast review used to mean opening four things (point-of-sale, shipments, the current forecast, the retailer's own file) and reconciling them by hand, item by item, account by account.
+A forecast review used to mean opening four things (point-of-sale, shipments, the current forecast, the retailer's own file) and reconciling them by hand, item by item, account by account.
 
 That had two problems, and the second was the expensive one.
 
-It was slow: one account took about five hours a week, more than the team could give 20-plus accounts every week, so Canada and Europe were reviewed monthly or skipped.
+It was slow: one account took about five hours, more than the team could give 20-plus accounts. Our process called for a review every two weeks, but in Canada and Europe, depending on priority and business size, accounts were only reviewed monthly.
 
 And it was **not reproducible**. Two planners could look at the same item and reach different conclusions, both defensible, because the judgment had never been written down. It lived in each person's head, where it could not be questioned, compared or improved. If nobody can explain a forecast, nobody can argue with it, even when it is wrong.
 
@@ -22,7 +22,7 @@ And it was **not reproducible**. Two planners could look at the same item and re
 | Deciding | person by person, not reproducible | written rules plus AI agents, every call recorded with its reason |
 | Checking | none; a second person re-read it if there was time | every call passes about thirty guardrails, and a separate agent tries to disprove each **flagged** call before a planner sees it |
 | The planner's week | review everything | judge what the rules could not settle |
-| Cadence | monthly | weekly, as the demand input to S&OP |
+| Cadence | every two weeks or monthly | weekly, as the demand input to S&OP |
 
 The checking layer is the part people ask about. It is not the same model run twice. A separate agent takes each flagged call and tries to disprove it against the raw weekly data: is the comparison like for like, is a single spike week driving it, do the other sources agree, is a tool limit behind it. It returns confirmed, suspect or refuted. In one case it showed that a 59% sales drop came from a single spike week, and a healthy item was not cut.
 

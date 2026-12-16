@@ -4,6 +4,8 @@ What changed on this site, and when. Numbers move only when the measurement behi
 
 ## 2026
 
+**December 15** — The review figures now describe the old cadence the way it was. Every account in all three regions was already reviewed before the system, every two weeks in the US and monthly in Canada and Europe. The earlier wording, one region to three and monthly to weekly, read as if two regions had gone unreviewed. The figure now shows the days between reviews, 14–30 down to 7. The estimate of about 3,100 hours a year came out with it, because it priced a weekly review that did not exist before. The review time, about 5 hours to 2 per account, is unchanged.
+
 **November 30** — The new-product page gives a result for the first time: 96% initial-order accuracy across all eight retailers, comparing initial orders with the plan agreed with each one. For a few hours it gave a different measure instead, the share of those orders shipped, at 98%.
 
 **November 16** — The work history now describes the on-time in-full result the way my resume does: by allocating short supply to fill high-priority orders complete. No figures changed.
