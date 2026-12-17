@@ -4,6 +4,8 @@ What changed on this site, and when. Numbers move only when the measurement behi
 
 ## 2026
 
+**December 17** — The new-product page and its summaries now keep the two parts of a launch apart. The initial pipeline fills are sized through CPFR, and the 100% on-time figure is measured against each retailer's reset date. The 12-month replenishment demand is modeled separately, from attribute-matched analog items. The earlier summary put the 100% right after the analog forecast, so it could read as that forecast's accuracy. The junior role on the home page now says the initial fills were planned, as the resume does. No figure changed.
+
 **December 16** — The new-product page now gives its result as 100% of initial pipeline fills delivered on time. This replaces the initial-order accuracy figure the page had given since November 30. The 2023 research role now reads Undergraduate Researcher. The inventory wording now says aged excess inventory and calls the three-year rule a threshold. No figure changed.
 
 **December 15** — The review figures now describe the old cadence the way it was. Every account in all three regions was already reviewed before the system, every two weeks in the US and monthly in Canada and Europe. The earlier wording, one region to three and monthly to weekly, read as if two regions had gone unreviewed. The figure now shows the days between reviews, 14–30 down to 7. The estimate of about 3,100 hours a year came out with it, because it priced a weekly review that did not exist before. The review time, about 5 hours to 2 per account, is unchanged.

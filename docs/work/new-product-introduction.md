@@ -1,6 +1,6 @@
 # Forecasting new products before they sell
 
-**I forecast 380+ new-item launches at eight retailers in the US, Canada and the UK, projecting each item's first 12 months of demand from attribute-matched analog items, with 100% of initial pipeline fills delivered on time.** I built the launch plan with each retailer through collaborative planning (CPFR). I also wrote the launch-window rules that stop the review system cutting a launch too early.
+**I forecast 380+ new-item launches at eight retailers in the US, Canada and the UK, using collaborative planning (CPFR) to size initial pipeline fills that arrived 100% on time for resets, and modeling each item's 12-month replenishment demand from attribute-matched analog items.** I also wrote the launch-window rules that stop the review system cutting a launch too early.
 
 [The problem](#the-problem) · [How a launch is forecast](#how-a-launch-is-forecast) · [Launch-window rules](#launch-window-rules) · [Limitations](#limitations)
 
@@ -16,9 +16,9 @@ A new item has no sales history, so its forecast has to come from somewhere othe
 
 ## How a launch is forecast
 
-For each of the 380+ retailer launches, a launch forecast is store count × comparable items' weekly sell-through per store × weeks, over the first 12 months, shaped by a starting seasonal curve.
+For each of the 380+ retailer launches, the initial pipeline fill, the first shipment that stocks the item for the retailer's reset, is sized through collaborative planning (CPFR). The 12-month replenishment forecast that follows is store count × comparable items' weekly sell-through per store × weeks, shaped by a starting seasonal curve.
 
-- **The retailer's planogram changes** say which items are added, kept or deleted, and when. The launch plan built on them is then agreed with the retailer through collaborative planning (CPFR).
+- **The retailer's planogram changes** say which items are added, kept or deleted, and when.
 - **Store counts**: how many of the retailer's stores will carry the item.
 - **Comparable (analog) items** are matched on attributes such as segment, color and design, and chosen by a planner, not by the system. Where the same item already sells at another retailer, its weekly sell-through per store is the strongest comparison available.
 - **A starting seasonal curve.** A vision model reads each new item's color from product images, and a fixed color-to-month table sets its starting curve until real sales replace it.
@@ -37,7 +37,7 @@ Backtested on 500 new-item cases over a 24-month lookback, false cuts fell from 
 
 ## Limitations
 
-- The 100% counts initial pipeline fills, the first shipments that stock each launch, delivered in time for the retailer's set date. Replenishment and sell-through are not in it.
+- The 100% counts initial pipeline fills, the first shipments that stock each launch, delivered in time for the retailer's reset date. Replenishment and sell-through are not in it.
 - The forecast is only as good as the comparable items a planner picks. The system does not choose them.
 - The color-to-season link is weak on existing items, which is why color only sets a new item's starting curve and is replaced by real sales as they arrive.
 - The EU false-cut rate of 12.5% is monitored, not solved, and 33 UK cases is too small a sample to conclude from.
